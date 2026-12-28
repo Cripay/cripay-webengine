@@ -1,6 +1,6 @@
 # Cripay for WebEngine CMS
 
-Accept USDT, USDC and BTC for MU Online servers running the WebEngine CMS website. This is a WebEngine CMS donation module that sells credits packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the credits are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
+Crypto payment gateway for WebEngine CMS. Accept USDT, USDC and Bitcoin payments for MU Online servers running the WebEngine CMS website. This is a WebEngine CMS donation module that sells credits packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the credits are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
 
 - Product page: https://cripay.app/for/webengine
 - Setup guide: https://docs.cripay.app/docs/plugins/webengine
